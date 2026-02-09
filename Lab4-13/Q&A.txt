@@ -1,0 +1,32 @@
+Lab4-13 
+Q1.The main differences between HTML and JSX syntax:
+
+-Attribute names
+
+HTML uses standard attributes like class, for
+
+JSX uses JavaScript-style names like className, htmlFor
+
+-JavaScript usage
+
+HTML cannot directly include JavaScript inside tags
+
+JSX allows JavaScript expressions inside { }
+
+-Syntax rules
+
+HTML is forgiving (some tags can be unclosed)
+
+JSX is strict (all tags must be closed, e.g. <img />)
+
+-Purpose
+
+HTML is used to create static web pages
+
+JSX is used in React to create dynamic user interfaces
+
+-Compilation
+
+HTML runs directly in the browser
+
+JSX must be compiled into JavaScript before running
